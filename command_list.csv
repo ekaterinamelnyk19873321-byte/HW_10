@@ -1,3 +1,4 @@
+git clone https://github.com/ekaterinamelnyk19873321-byte/HW_10.git
     1  git status
     2  touch text_ignore.txt
     3  echo text_ignore.txt >> .gitignore
